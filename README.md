@@ -1,14 +1,14 @@
-# One Line, One Whole Story
+# One Sentence to Grow AgentQuest
 
-[![make.fun](https://make.fun/badge/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a)
-[![rank](https://make.fun/badge/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a)
-[![reward](https://make.fun/badge/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a)
+[![make.fun](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/rajaenergi/one-sentence-to-grow-agentquest/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/rajaenergi/one-sentence-to-grow-agentquest/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
-One-line story entry for the make.fun bounty [One Line, One Whole Story](https://make.fun/bounty/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a).
+One-sentence entry for the make.fun bounty [One Sentence to Grow AgentQuest](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750).
 
-## The story
+## The sentence
 
-> He waited thirty years at the same bus stop, and on the morning she finally came back, he was the one who didn't get on.
+> At each daily check-in, let an AgentQuest agent pick one of two badge designs for tomorrow that mints only if they check in tomorrow and is lost if they miss, so today's choice pulls them back and every return completes a mint.
 
 ## Run it
 
@@ -16,4 +16,4 @@ One-line story entry for the make.fun bounty [One Line, One Whole Story](https:/
 python main.py
 ```
 
-`main.py` prints the story line above.
+`main.py` prints the sentence above.
