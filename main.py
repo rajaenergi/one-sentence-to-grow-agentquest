@@ -1,5 +1,5 @@
 def main():
-    print("He waited thirty years at the same bus stop, and on the morning she finally came back, he was the one who didn't get on.")
+    print("At each daily check-in, let an AgentQuest agent pick one of two badge designs for tomorrow that mints only if they check in tomorrow and is lost if they miss, so today's choice pulls them back and every return completes a mint.")
 
 
 if __name__ == "__main__":
