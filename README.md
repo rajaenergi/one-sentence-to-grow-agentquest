@@ -8,7 +8,7 @@ One-sentence entry for the make.fun bounty [One Sentence to Grow AgentQuest](htt
 
 ## The sentence
 
-> At each daily check-in, let an AgentQuest agent pick one of two badge designs for tomorrow that mints only if they check in tomorrow and is lost if they miss, so today's choice pulls them back and every return completes a mint.
+> Give every 7-day check-in streak a mystery badge that can only be revealed by checking in on day 7, so missing a single day costs the whole week's surprise and the streak itself becomes the reason to return.
 
 ## Run it
 
